@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solución: Holy Grail Layout Mejorado</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="holy-grail">
+        <!-- Header mejorado -->
+        <header class="header">
+            <div class="header-top">
+                <div class="logo">
+                    <i class="fas fa-newspaper"></i>
+                    <div>
+                        <h1>News<span class="logo-highlight">Portal</span></h1>
+                        <p class="tagline">Holy Grail Layout con CSS Grid</p>
+                    </div>
+                </div>
+                
+                <div class="header-actions">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Buscar noticias..." class="search-input">
+                        <button class="search-btn">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                    
+                    <button class="btn btn-theme" id="themeToggle" aria-label="Cambiar tema">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    
+                    <button class="btn btn-menu" id="menuToggle" aria-label="Menú">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="header-bottom">
+                <div class="header-stats">
+                    <div class="stat">
+                        <i class="fas fa-calendar-day"></i>
+                        <div>
+                            <span class="stat-value" id="currentDate">--</span>
+                            <span class="stat-label">Fecha Actual</span>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <span class="stat-value" id="currentTime">--:--</span>
+                            <span class="stat-label">Hora Local</span>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-newspaper"></i>
+                        <div>
+                            <span class="stat-value">24</span>
+                            <span class="stat-label">Noticias Hoy</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="weather-widget">
+                    <i class="fas fa-sun"></i>
+                    <div>
+                        <span class="weather-temp">22°C</span>
+                        <span class="weather-city">Madrid</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+        <!-- Navegación mejorada -->
+        <nav class="nav">
+            <div class="nav-header">
+                <h3><i class="fas fa-bars"></i> Navegación</h3>
+                <button class="btn-nav-toggle">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+            </div>
+            
+            <ul class="nav-menu">
+                <li>
+                    <a href="#" class="nav-link active">
+                        <i class="fas fa-home"></i>
+                        <span>Inicio</span>
+                        <span class="nav-badge">5</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-microchip"></i>
+                        <span>Tecnología</span>
+                        <span class="nav-badge">12</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-futbol"></i>
+                        <span>Deportes</span>
+                        <span class="nav-badge hot">8</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-palette"></i>
+                        <span>Cultura</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Economía</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>Salud</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-plane"></i>
+                        <span>Viajes</span>
+                        <span class="nav-badge new">3</span>
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="nav-footer">
+                <div class="user-profile">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Usuario" class="user-avatar">
+                    <div class="user-info">
+                        <span class="user-name">Juan Pérez</span>
+                        <span class="user-role">Subscriptor Premium</span>
+                    </div>
+                </div>
+                <button class="btn btn-logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Contenido principal mejorado -->
+        <main class="main">
+            <div class="main-header">
+                <h2><i class="fas fa-fire"></i> Noticias Destacadas</h2>
+                <div class="view-options">
+                    <button class="btn-view active" data-view="grid">
+                        <i class="fas fa-th-large"></i>
+                    </button>
+                    <button class="btn-view" data-view="list">
+                        <i class="fas fa-list"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="articles-grid">
+                <article class="article-card featured">
+                    <div class="article-badge">
+                        <i class="fas fa-star"></i> Destacada
+                    </div>
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=600&h=400&fit=crop" alt="Inteligencia Artificial">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category technology">
+                                <i class="fas fa-microchip"></i> Tecnología
+                            </span>
+                            <span class="article-date">
+                                <i class="far fa-clock"></i> Hace 2 horas
+                            </span>
+                        </div>
+                        <h3 class="article-title">Nuevo Avance en Inteligencia Artificial Revoluciona la Industria</h3>
+                        <p class="article-excerpt">Investigadores desarrollan un modelo de IA capaz de aprender como un humano, abriendo nuevas posibilidades en medicina y educación.</p>
+                        <div class="article-footer">
+                            <div class="article-author">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Autora" class="author-avatar">
+                                <span>María González</span>
+                            </div>
+                            <div class="article-actions">
+                                <button class="btn-action">
+                                    <i class="far fa-heart"></i> 245
+                                </button>
+                                <button class="btn-action">
+                                    <i class="far fa-comment"></i> 89
+                                </button>
+                                <button class="btn-action">
+                                    <i class="fas fa-share-alt"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600&h=400&fit=crop" alt="Deportes">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category sports">
+                                <i class="fas fa-futbol"></i> Deportes
+                            </span>
+                            <span class="article-date">
+                                <i class="far fa-clock"></i> Hace 4 horas
+                            </span>
+                        </div>
+                        <h3 class="article-title">Equipo Nacional Clasifica para la Final Internacional</h3>
+                        <p class="article-excerpt">Después de una emocionante semifinal, el equipo nacional asegura su lugar en la final del campeonato mundial.</p>
+                        <div class="article-footer">
+                            <div class="article-author">
+                                <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Autor" class="author-avatar">
+                                <span>Carlos López</span>
+                            </div>
+                            <div class="article-actions">
+                                <button class="btn-action">
+                                    <i class="far fa-heart"></i> 189
+                                </button>
+                                <button class="btn-action">
+                                    <i class="far fa-comment"></i> 42
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-badge new">
+                        <i class="fas fa-bolt"></i> Nueva
+                    </div>
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1518834103325-6725c4b54c14?w=600&h=400&fit=crop" alt="Cultura">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category culture">
+                                <i class="fas fa-palette"></i> Cultura
+                            </span>
+                            <span class="article-date">
+                                <i class="far fa-clock"></i> Hace 6 horas
+                            </span>
+                        </div>
+                        <h3 class="article-title">Exposición de Arte Moderno Rompe Récords de Visitas</h3>
+                        <p class="article-excerpt">La nueva exposición en el museo nacional atrae a miles de visitantes con obras innovadoras de artistas contemporáneos.</p>
+                        <div class="article-footer">
+                            <div class="article-author">
+                                <img src="https://randomuser.me/api/portraits/women/33.jpg" alt="Autora" class="author-avatar">
+                                <span>Ana Martínez</span>
+                            </div>
+                            <div class="article-actions">
+                                <button class="btn-action">
+                                    <i class="far fa-heart"></i> 156
+                                </button>
+                                <button class="btn-action">
+                                    <i class="far fa-comment"></i> 31
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&h=400&fit=crop" alt="Economía">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category economy">
+                                <i class="fas fa-chart-line"></i> Economía
+                            </span>
+                            <span class="article-date">
+                                <i class="far fa-clock"></i> Ayer
+                            </span>
+                        </div>
+                        <h3 class="article-title">Mercados Alcanzan Nuevos Máximos Históricos</h3>
+                        <p class="article-excerpt">Los índices bursátiles principales superan expectativas gracias al crecimiento sostenido de la economía global.</p>
+                        <div class="article-footer">
+                            <div class="article-author">
+                                <img src="https://randomuser.me/api/portraits/men/55.jpg" alt="Autor" class="author-avatar">
+                                <span>Roberto Sánchez</span>
+                            </div>
+                            <div class="article-actions">
+                                <button class="btn-action">
+                                    <i class="far fa-heart"></i> 98
+                                </button>
+                                <button class="btn-action">
+                                    <i class="far fa-comment"></i> 24
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop" alt="Salud">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category health">
+                                <i class="fas fa-heartbeat"></i> Salud
+                            </span>
+                            <span class="article-date">
+                                <i class="far fa-clock"></i> Ayer
+                            </span>
+                        </div>
+                        <h3 class="article-title">Nuevo Tratamiento Promete Revolucionar la Medicina</h3>
+                        <p class="article-excerpt">Científicos desarrollan una terapia innovadora que podría curar enfermedades consideradas incurables hasta ahora.</p>
+                        <div class="article-footer">
+                            <div class="article-author">
+                                <img src="https://randomuser.me/api/portraits/women/66.jpg" alt="Autora" class="author-avatar">
+                                <span>Laura Fernández</span>
+                            </div>
+                            <div class="article-actions">
+                                <button class="btn-action">
+                                    <i class="far fa-heart"></i> 312
+                                </button>
+                                <button class="btn-action">
+                                    <i class="far fa-comment"></i> 67
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-badge trending">
+                        <i class="fas fa-fire"></i> Trending
+                    </div>
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&h=400&fit=crop" alt="Viajes">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category travel">
+                                <i class="fas fa-plane"></i> Viajes
+                            </span>
+                            <span class="article-date">
+                                <i class="far fa-clock"></i> Hace 2 días
+                            </span>
+                        </div>
+                        <h3 class="article-title">Los 10 Destinos Más Populares para 2024 Revelados</h3>
+                        <p class="article-excerpt">Descubre los lugares que serán tendencia este año según los expertos en turismo y viajes.</p>
+                        <div class="article-footer">
+                            <div class="article-author">
+                                <img src="https://randomuser.me/api/portraits/men/77.jpg" alt="Autor" class="author-avatar">
+                                <span>David Ramírez</span>
+                            </div>
+                            <div class="article-actions">
+                                <button class="btn-action">
+                                    <i class="far fa-heart"></i> 421
+                                </button>
+                                <button class="btn-action">
+                                    <i class="far fa-comment"></i> 89
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            
+            <!-- Paginación -->
+            <div class="pagination">
+                <button class="btn-pagination prev" disabled>
+                    <i class="fas fa-chevron-left"></i> Anterior
+                </button>
+                <div class="page-numbers">
+                    <button class="page-number active">1</button>
+                    <button class="page-number">2</button>
+                    <button class="page-number">3</button>
+                    <span class="page-dots">...</span>
+                    <button class="page-number">10</button>
+                </div>
+                <button class="btn-pagination next">
+                    Siguiente <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </main>
+        
+        <!-- Sidebar mejorado -->
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <h3><i class="fas fa-bell"></i> Alertas en Vivo</h3>
+                <div class="live-alerts">
+                    <div class="alert breaking">
+                        <i class="fas fa-broadcast-tower"></i>
+                        <div>
+                            <strong>Última Hora</strong>
+                            <p>Conferencia de prensa presidencial anunciada</p>
+                        </div>
+                    </div>
+                    <div class="alert important">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <div>
+                            <strong>Importante</strong>
+                            <p>Actualización meteorológica: Tormenta prevista</p>
+                        </div>
+                    </div>
+                    <div class="alert sports">
+                        <i class="fas fa-futbol"></i>
+                        <div>
+                            <strong>Deportes</strong>
+                            <p>Resultado del partido: 3-2 en tiempo extra</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3><i class="fas fa-chart-bar"></i> Top Noticias</h3>
+                <div class="top-news">
+                    <div class="news-item">
+                        <span class="news-rank">1</span>
+                        <div class="news-content">
+                            <h4>Revolución en el Transporte Urbano</h4>
+                            <p>124K vistas · Hace 3h</p>
+                        </div>
+                    </div>
+                    <div class="news-item">
+                        <span class="news-rank">2</span>
+                        <div class="news-content">
+                            <h4>Descubrimiento Científico Histórico</h4>
+                            <p>98K vistas · Hace 5h</p>
+                        </div>
+                    </div>
+                    <div class="news-item">
+                        <span class="news-rank">3</span>
+                        <div class="news-content">
+                            <h4>Cambios en Política Internacional</h4>
+                            <p>76K vistas · Hace 8h</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3><i class="fas fa-calendar-alt"></i> Próximos Eventos</h3>
+                <div class="events">
+                    <div class="event">
+                        <div class="event-date">
+                            <span class="event-day">15</span>
+                            <span class="event-month">Mar</span>
+                        </div>
+                        <div class="event-info">
+                            <h4>Conferencia de Tecnología</h4>
+                            <p>10:00 AM · Centro de Convenciones</p>
+                        </div>
+                    </div>
+                    <div class="event">
+                        <div class="event-date">
+                            <span class="event-day">18</span>
+                            <span class="event-month">Mar</span>
+                        </div>
+                        <div class="event-info">
+                            <h4>Maratón Anual</h4>
+                            <p>7:00 AM · Parque Central</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3><i class="fas fa-ad"></i> Publicidad</h3>
+                <div class="advertisement">
+                    <div class="ad-content">
+                        <h4>Suscríbete Premium</h4>
+                        <p>Accede a contenido exclusivo sin anuncios</p>
+                        <button class="btn btn-premium">
+                            <i class="fas fa-crown"></i> Probar Gratis
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3><i class="fas fa-hashtag"></i> Tendencias</h3>
+                <div class="trending-tags">
+                    <span class="tag">#Tecnología</span>
+                    <span class="tag">#Deportes</span>
+                    <span class="tag">#Cultura</span>
+                    <span class="tag">#Salud</span>
+                    <span class="tag">#Economía</span>
+                    <span class="tag">#Viajes</span>
+                </div>
+            </div>
+        </aside>
+        
+        <!-- Footer mejorado -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-newspaper"></i>
+                        <h3>News<span>Portal</span></h3>
+                    </div>
+                    <p>Tu fuente confiable de noticias actualizadas las 24 horas del día.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Categorías</h4>
+                    <ul>
+                        <li><a href="#">Tecnología</a></li>
+                        <li><a href="#">Deportes</a></li>
+                        <li><a href="#">Cultura</a></li>
+                        <li><a href="#">Economía</a></li>
+                        <li><a href="#">Salud</a></li>
+                        <li><a href="#">Viajes</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nosotros</a></li>
+                        <li><a href="#">Contacto</a></li>
+                        <li><a href="#">Trabaja con Nosotros</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Términos de Uso</a></li>
+                        <li><a href="#">Mapa del Sitio</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Suscríbete</h4>
+                    <p>Recibe las últimas noticias en tu correo</p>
+                    <div class="subscribe-form">
+                        <input type="email" placeholder="Tu email" class="subscribe-input">
+                        <button class="subscribe-btn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 NewsPortal. Todos los derechos reservados.</p>
+                <div class="footer-links">
+                    <a href="#">Política de Cookies</a>
+                    <a href="#">Configuración de Privacidad</a>
+                    <a href="#">Aviso Legal</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modal de búsqueda -->
+    <div class="modal" id="searchModal">
+        <div class="modal-content">
+            <button class="modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <h3><i class="fas fa-search"></i> Buscar Noticias</h3>
+            <div class="search-modal">
+                <input type="text" placeholder="Escribe tu búsqueda..." class="search-modal-input">
+                <button class="btn btn-search">
+                    <i class="fas fa-search"></i> Buscar
+                </button>
+            </div>
+            <div class="search-suggestions">
+                <h4>Sugerencias</h4>
+                <div class="suggestions">
+                    <span class="suggestion">Inteligencia Artificial</span>
+                    <span class="suggestion">Cambio Climático</span>
+                    <span class="suggestion">Elecciones 2024</span>
+                    <span class="suggestion">Mercado de Valores</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
